@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\Users\Lincoln\Music\LABS\lerning\tic tak toe\tic tak toe\main.cpp(117,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  tic tak toe.vcxproj -> C:\Users\Lincoln\Music\LABS\lerning\tic tak toe\x64\Debug\tic tak toe.exe
